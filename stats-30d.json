@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:05:04.187Z",
+  "generated_at": "2026-11-30T18:05:04.615Z",
   "totals": {
     "users": 33,
     "clubs": 33,
@@ -9,7 +9,7 @@
     "events_ongoing": 25,
     "rounds": 520,
     "rating_changes": 2080,
-    "page_views": 1268,
+    "page_views": 1269,
     "unique_visitors": 407,
     "unique_visitors_in_period": 407
   },
@@ -42,14 +42,14 @@
         "visitors": 3
       },
       {
+        "value": "m.facebook.com",
+        "views": 24,
+        "visitors": 19
+      },
+      {
         "value": "l.facebook.com",
         "views": 23,
         "visitors": 14
-      },
-      {
-        "value": "m.facebook.com",
-        "views": 23,
-        "visitors": 19
       },
       {
         "value": "google.com",
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1051,
-        "visitors": 233
+        "views": 1052,
+        "visitors": 234
       },
       {
         "value": "fb",
@@ -112,8 +112,8 @@
       },
       {
         "value": "/auth",
-        "views": 68,
-        "visitors": 55
+        "views": 69,
+        "visitors": 56
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 910,
+        "views": 911,
         "visitors": 158
       },
       {
@@ -323,7 +323,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 752,
+        "views": 753,
         "visitors": 155
       },
       {
@@ -350,7 +350,7 @@
       },
       {
         "value": "Chrome",
-        "views": 335,
+        "views": 336,
         "visitors": 106
       },
       {
@@ -387,7 +387,7 @@
       },
       {
         "value": "Android",
-        "views": 72,
+        "views": 73,
         "visitors": 32
       },
       {
@@ -414,7 +414,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 935,
+        "views": 936,
         "visitors": 153
       },
       {
@@ -737,7 +737,7 @@
       "new_players": 12,
       "new_events": 3,
       "rounds_played": 12,
-      "page_views": 14,
+      "page_views": 15,
       "unique_visitors": 6
     }
   ]
