@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:05:04.603Z",
+  "generated_at": "2026-12-01T05:05:04.911Z",
   "totals": {
     "users": 36,
     "clubs": 37,
@@ -9,27 +9,27 @@
     "events_ongoing": 30,
     "rounds": 568,
     "rating_changes": 2272,
-    "page_views": 1412,
-    "unique_visitors": 425,
-    "unique_visitors_in_period": 425
+    "page_views": 1423,
+    "unique_visitors": 426,
+    "unique_visitors_in_period": 426
   },
   "days": 30,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 857,
-        "visitors": 149
+        "views": 861,
+        "visitors": 150
+      },
+      {
+        "value": "appleid.apple.com",
+        "views": 75,
+        "visitors": 6
       },
       {
         "value": "lovable.dev",
         "views": 68,
         "visitors": 11
-      },
-      {
-        "value": "appleid.apple.com",
-        "views": 68,
-        "visitors": 6
       },
       {
         "value": "oauth.lovable.app",
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1190,
-        "visitors": 248
+        "views": 1201,
+        "visitors": 249
       },
       {
         "value": "fb",
@@ -102,22 +102,22 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 402,
+        "views": 404,
         "visitors": 220
       },
       {
         "value": "/dashboard",
-        "views": 249,
+        "views": 251,
         "visitors": 38
       },
       {
         "value": "/auth",
-        "views": 86,
-        "visitors": 65
+        "views": 88,
+        "visitors": 66
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 84,
+        "views": 87,
         "visitors": 11
       },
       {
@@ -191,6 +191,11 @@
         "visitors": 3
       },
       {
+        "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
+        "views": 8,
+        "visitors": 3
+      },
+      {
         "value": "/events/611f1b7d-725f-44a1-add0-4d26e422dca9",
         "views": 8,
         "visitors": 5
@@ -199,11 +204,6 @@
         "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
         "views": 8,
         "visitors": 1
-      },
-      {
-        "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
-        "views": 8,
-        "visitors": 3
       },
       {
         "value": "/events/b894a91e-6ad1-4902-a976-9af59080251c",
@@ -216,14 +216,14 @@
         "visitors": 5
       },
       {
-        "value": "/events/aba0ecf2-9e4b-48e3-b81f-d45a0959cdb2",
-        "views": 6,
-        "visitors": 2
-      },
-      {
         "value": "/groups/09216332-4635-4066-8cfa-20cbec29357a",
         "views": 6,
         "visitors": 3
+      },
+      {
+        "value": "/events/aba0ecf2-9e4b-48e3-b81f-d45a0959cdb2",
+        "views": 6,
+        "visitors": 2
       }
     ]
   },
@@ -231,8 +231,8 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1041,
-        "visitors": 169
+        "views": 1052,
+        "visitors": 170
       },
       {
         "value": "(none)",
@@ -323,8 +323,8 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 850,
-        "visitors": 168
+        "views": 861,
+        "visitors": 169
       },
       {
         "value": "desktop",
@@ -345,8 +345,8 @@
     "browsers": [
       {
         "value": "Other",
-        "views": 632,
-        "visitors": 74
+        "views": 636,
+        "visitors": 75
       },
       {
         "value": "Chrome",
@@ -355,7 +355,7 @@
       },
       {
         "value": "Safari",
-        "views": 171,
+        "views": 178,
         "visitors": 72
       },
       {
@@ -377,8 +377,8 @@
     "os": [
       {
         "value": "iOS",
-        "views": 828,
-        "visitors": 149
+        "views": 839,
+        "visitors": 150
       },
       {
         "value": "Windows",
@@ -414,8 +414,8 @@
     "languages": [
       {
         "value": "da",
-        "views": 1062,
-        "visitors": 164
+        "views": 1073,
+        "visitors": 165
       },
       {
         "value": "en",
@@ -737,8 +737,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 3,
-      "unique_visitors": 2
+      "page_views": 14,
+      "unique_visitors": 5
     }
   ]
 }
