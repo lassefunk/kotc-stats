@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T09:05:06.543Z",
+  "generated_at": "2026-12-01T10:05:06.770Z",
   "totals": {
     "users": 38,
     "clubs": 38,
     "players": 354,
     "events": 94,
-    "events_closed": 62,
-    "events_ongoing": 32,
-    "rounds": 577,
-    "rating_changes": 2308,
-    "page_views": 1447,
+    "events_closed": 63,
+    "events_ongoing": 31,
+    "rounds": 589,
+    "rating_changes": 2356,
+    "page_views": 1452,
     "unique_visitors": 428,
     "unique_visitors_in_period": 428
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 885,
+        "views": 890,
         "visitors": 152
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1225,
+        "views": 1230,
         "visitors": 251
       },
       {
@@ -137,7 +137,7 @@
       },
       {
         "value": "/groups/0b54fd22-61ab-4181-892e-79264b8f8bbc",
-        "views": 18,
+        "views": 21,
         "visitors": 4
       },
       {
@@ -166,14 +166,14 @@
         "visitors": 11
       },
       {
-        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
-        "views": 11,
-        "visitors": 4
-      },
-      {
         "value": "/terms",
         "views": 11,
         "visitors": 8
+      },
+      {
+        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
+        "views": 11,
+        "visitors": 4
       },
       {
         "value": "/about",
@@ -191,14 +191,14 @@
         "visitors": 3
       },
       {
-        "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
-        "views": 8,
-        "visitors": 1
-      },
-      {
         "value": "/groups/615b28bb-14b2-409c-b40c-032026b36f54",
         "views": 8,
         "visitors": 3
+      },
+      {
+        "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
+        "views": 8,
+        "visitors": 1
       },
       {
         "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1075,
+        "views": 1080,
         "visitors": 171
       },
       {
@@ -328,7 +328,7 @@
       },
       {
         "value": "desktop",
-        "views": 311,
+        "views": 316,
         "visitors": 79
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "value": "Edge",
-        "views": 62,
+        "views": 67,
         "visitors": 4
       },
       {
@@ -382,7 +382,7 @@
       },
       {
         "value": "Windows",
-        "views": 261,
+        "views": 266,
         "visitors": 47
       },
       {
@@ -414,7 +414,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1096,
+        "views": 1101,
         "visitors": 166
       },
       {
@@ -4086,8 +4086,8 @@
       "new_clubs": 1,
       "new_players": 24,
       "new_events": 4,
-      "rounds_played": 12,
-      "page_views": 38,
+      "rounds_played": 24,
+      "page_views": 43,
       "unique_visitors": 9
     }
   ]
