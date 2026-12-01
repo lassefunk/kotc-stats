@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:05:05.154Z",
+  "generated_at": "2026-12-01T13:05:04.320Z",
   "totals": {
     "users": 39,
     "clubs": 39,
@@ -9,16 +9,16 @@
     "events_ongoing": 32,
     "rounds": 601,
     "rating_changes": 2404,
-    "page_views": 1469,
-    "unique_visitors": 429,
-    "unique_visitors_in_period": 429
+    "page_views": 1476,
+    "unique_visitors": 431,
+    "unique_visitors_in_period": 431
   },
   "days": 30,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 907,
+        "views": 912,
         "visitors": 153
       },
       {
@@ -38,8 +38,8 @@
       },
       {
         "value": "facebook.com",
-        "views": 57,
-        "visitors": 47
+        "views": 58,
+        "visitors": 48
       },
       {
         "value": "m.facebook.com",
@@ -85,13 +85,13 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1247,
+        "views": 1252,
         "visitors": 252
       },
       {
         "value": "fb",
-        "views": 15,
-        "visitors": 14
+        "views": 16,
+        "visitors": 15
       },
       {
         "value": "facebook",
@@ -102,17 +102,17 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 408,
-        "visitors": 222
+        "views": 409,
+        "visitors": 223
       },
       {
         "value": "/dashboard",
-        "views": 258,
+        "views": 259,
         "visitors": 41
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 96,
+        "views": 98,
         "visitors": 14
       },
       {
@@ -171,14 +171,19 @@
         "visitors": 8
       },
       {
+        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
+        "views": 11,
+        "visitors": 4
+      },
+      {
         "value": "/terms",
         "views": 11,
         "visitors": 8
       },
       {
-        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
-        "views": 11,
-        "visitors": 4
+        "value": "/events/b894a91e-6ad1-4902-a976-9af59080251c",
+        "views": 10,
+        "visitors": 5
       },
       {
         "value": "/about",
@@ -199,11 +204,6 @@
         "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
         "views": 8,
         "visitors": 1
-      },
-      {
-        "value": "/events/b894a91e-6ad1-4902-a976-9af59080251c",
-        "views": 8,
-        "visitors": 5
       },
       {
         "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
@@ -231,8 +231,8 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1097,
-        "visitors": 172
+        "views": 1103,
+        "visitors": 173
       },
       {
         "value": "(none)",
@@ -323,12 +323,12 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 891,
-        "visitors": 171
+        "views": 892,
+        "visitors": 172
       },
       {
         "value": "desktop",
-        "views": 316,
+        "views": 321,
         "visitors": 79
       },
       {
@@ -355,12 +355,12 @@
       },
       {
         "value": "Safari",
-        "views": 178,
-        "visitors": 72
+        "views": 179,
+        "visitors": 73
       },
       {
         "value": "Edge",
-        "views": 67,
+        "views": 72,
         "visitors": 4
       },
       {
@@ -377,12 +377,12 @@
     "os": [
       {
         "value": "iOS",
-        "views": 869,
-        "visitors": 152
+        "views": 870,
+        "visitors": 153
       },
       {
         "value": "Windows",
-        "views": 266,
+        "views": 271,
         "visitors": 47
       },
       {
@@ -414,8 +414,8 @@
     "languages": [
       {
         "value": "da",
-        "views": 1118,
-        "visitors": 167
+        "views": 1124,
+        "visitors": 168
       },
       {
         "value": "en",
@@ -737,8 +737,8 @@
       "new_players": 36,
       "new_events": 7,
       "rounds_played": 36,
-      "page_views": 60,
-      "unique_visitors": 11
+      "page_views": 67,
+      "unique_visitors": 13
     }
   ]
 }
