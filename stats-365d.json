@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:05:06.770Z",
+  "generated_at": "2026-12-01T08:05:07.133Z",
   "totals": {
     "users": 37,
     "clubs": 37,
@@ -9,7 +9,7 @@
     "events_ongoing": 30,
     "rounds": 568,
     "rating_changes": 2272,
-    "page_views": 1427,
+    "page_views": 1432,
     "unique_visitors": 427,
     "unique_visitors_in_period": 427
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 865,
+        "views": 870,
         "visitors": 151
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1205,
+        "views": 1210,
         "visitors": 250
       },
       {
@@ -102,12 +102,12 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 405,
+        "views": 406,
         "visitors": 221
       },
       {
         "value": "/dashboard",
-        "views": 251,
+        "views": 253,
         "visitors": 38
       },
       {
@@ -117,7 +117,7 @@
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 87,
+        "views": 89,
         "visitors": 11
       },
       {
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1055,
+        "views": 1060,
         "visitors": 170
       },
       {
@@ -328,7 +328,7 @@
       },
       {
         "value": "desktop",
-        "views": 301,
+        "views": 306,
         "visitors": 79
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "value": "Edge",
-        "views": 52,
+        "views": 57,
         "visitors": 4
       },
       {
@@ -382,7 +382,7 @@
       },
       {
         "value": "Windows",
-        "views": 251,
+        "views": 256,
         "visitors": 47
       },
       {
@@ -414,7 +414,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1076,
+        "views": 1081,
         "visitors": 165
       },
       {
@@ -4087,8 +4087,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 18,
-      "unique_visitors": 7
+      "page_views": 23,
+      "unique_visitors": 8
     }
   ]
 }
