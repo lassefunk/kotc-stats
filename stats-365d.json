@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:05:06.706Z",
+  "generated_at": "2026-12-02T07:05:07.808Z",
   "totals": {
     "users": 39,
     "clubs": 39,
@@ -9,9 +9,9 @@
     "events_ongoing": 32,
     "rounds": 601,
     "rating_changes": 2404,
-    "page_views": 1514,
-    "unique_visitors": 440,
-    "unique_visitors_in_period": 440
+    "page_views": 1515,
+    "unique_visitors": 441,
+    "unique_visitors_in_period": 441
   },
   "days": 365,
   "sources": {
@@ -48,8 +48,8 @@
       },
       {
         "value": "l.facebook.com",
-        "views": 23,
-        "visitors": 14
+        "views": 24,
+        "visitors": 15
       },
       {
         "value": "google.com",
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1285,
-        "visitors": 256
+        "views": 1286,
+        "visitors": 257
       },
       {
         "value": "fb",
@@ -102,8 +102,8 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 424,
-        "visitors": 228
+        "views": 425,
+        "visitors": 229
       },
       {
         "value": "/dashboard",
@@ -231,8 +231,8 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1132,
-        "visitors": 175
+        "views": 1133,
+        "visitors": 176
       },
       {
         "value": "(none)",
@@ -328,8 +328,8 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 915,
-        "visitors": 176
+        "views": 916,
+        "visitors": 177
       },
       {
         "value": "desktop",
@@ -355,8 +355,8 @@
       },
       {
         "value": "Chrome",
-        "views": 346,
-        "visitors": 108
+        "views": 347,
+        "visitors": 109
       },
       {
         "value": "Safari",
@@ -392,8 +392,8 @@
       },
       {
         "value": "Android",
-        "views": 73,
-        "visitors": 32
+        "views": 74,
+        "visitors": 33
       },
       {
         "value": "macOS",
@@ -419,8 +419,8 @@
     "languages": [
       {
         "value": "da",
-        "views": 1156,
-        "visitors": 171
+        "views": 1157,
+        "visitors": 172
       },
       {
         "value": "en",
@@ -4092,8 +4092,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 2,
-      "unique_visitors": 2
+      "page_views": 3,
+      "unique_visitors": 3
     }
   ]
 }
