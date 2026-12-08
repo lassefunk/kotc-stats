@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:05:04.781Z",
+  "generated_at": "2026-12-08T09:05:05.029Z",
   "totals": {
     "users": 40,
     "clubs": 41,
@@ -9,16 +9,16 @@
     "events_ongoing": 34,
     "rounds": 640,
     "rating_changes": 2560,
-    "page_views": 1850,
-    "unique_visitors": 533,
-    "unique_visitors_in_period": 533
+    "page_views": 1854,
+    "unique_visitors": 534,
+    "unique_visitors_in_period": 534
   },
   "days": 30,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 1112,
+        "views": 1115,
         "visitors": 189
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1539,
+        "views": 1542,
         "visitors": 293
       },
       {
@@ -107,12 +107,12 @@
       },
       {
         "value": "/dashboard",
-        "views": 308,
+        "views": 309,
         "visitors": 52
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 151,
+        "views": 152,
         "visitors": 24
       },
       {
@@ -201,14 +201,14 @@
         "visitors": 7
       },
       {
-        "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
-        "views": 8,
-        "visitors": 3
-      },
-      {
         "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
         "views": 8,
         "visitors": 1
+      },
+      {
+        "value": "/groups/d6349965-78cf-496d-8385-137474bef1d5",
+        "views": 8,
+        "visitors": 3
       },
       {
         "value": "/groups/615b28bb-14b2-409c-b40c-032026b36f54",
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1366,
+        "views": 1369,
         "visitors": 201
       },
       {
@@ -338,7 +338,7 @@
       },
       {
         "value": "desktop",
-        "views": 358,
+        "views": 361,
         "visitors": 85
       },
       {
@@ -370,7 +370,7 @@
       },
       {
         "value": "Edge",
-        "views": 77,
+        "views": 80,
         "visitors": 4
       },
       {
@@ -392,7 +392,7 @@
       },
       {
         "value": "Windows",
-        "views": 306,
+        "views": 309,
         "visitors": 53
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1396,
+        "views": 1399,
         "visitors": 196
       },
       {
@@ -752,8 +752,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 2,
-      "unique_visitors": 2
+      "page_views": 6,
+      "unique_visitors": 4
     }
   ]
 }
