@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T20:05:09.536Z",
+  "generated_at": "2026-12-09T21:05:07.458Z",
   "totals": {
     "users": 40,
     "clubs": 43,
-    "players": 418,
-    "events": 113,
+    "players": 419,
+    "events": 114,
     "events_closed": 77,
-    "events_ongoing": 36,
+    "events_ongoing": 37,
     "rounds": 668,
     "rating_changes": 2672,
-    "page_views": 1922,
+    "page_views": 1926,
     "unique_visitors": 538,
     "unique_visitors_in_period": 538
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 1149,
+        "views": 1153,
         "visitors": 190
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1608,
+        "views": 1612,
         "visitors": 295
       },
       {
@@ -102,12 +102,12 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 511,
+        "views": 512,
         "visitors": 263
       },
       {
         "value": "/dashboard",
-        "views": 324,
+        "views": 325,
         "visitors": 52
       },
       {
@@ -137,7 +137,7 @@
       },
       {
         "value": "/groups/28230755-9282-4e40-9357-8cf371040fea",
-        "views": 26,
+        "views": 27,
         "visitors": 3
       },
       {
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1434,
+        "views": 1438,
         "visitors": 202
       },
       {
@@ -333,7 +333,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1202,
+        "views": 1206,
         "visitors": 214
       },
       {
@@ -355,7 +355,7 @@
     "browsers": [
       {
         "value": "Other",
-        "views": 814,
+        "views": 818,
         "visitors": 89
       },
       {
@@ -387,7 +387,7 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1175,
+        "views": 1179,
         "visitors": 191
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1463,
+        "views": 1467,
         "visitors": 196
       },
       {
@@ -4099,10 +4099,10 @@
       "date": "2026-12-09",
       "new_users": 0,
       "new_clubs": 0,
-      "new_players": 1,
-      "new_events": 0,
+      "new_players": 2,
+      "new_events": 1,
       "rounds_played": 0,
-      "page_views": 27,
+      "page_views": 31,
       "unique_visitors": 7
     }
   ]
