@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:05:07.668Z",
+  "generated_at": "2026-12-09T00:05:07.139Z",
   "totals": {
     "users": 40,
     "clubs": 43,
@@ -455,16 +455,6 @@
     ]
   },
   "daily": [
-    {
-      "date": "2025-12-09",
-      "new_users": 0,
-      "new_clubs": 0,
-      "new_players": 0,
-      "new_events": 0,
-      "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
-    },
     {
       "date": "2025-12-10",
       "new_users": 0,
@@ -4104,6 +4094,16 @@
       "rounds_played": 28,
       "page_views": 47,
       "unique_visitors": 12
+    },
+    {
+      "date": "2026-12-09",
+      "new_users": 0,
+      "new_clubs": 0,
+      "new_players": 0,
+      "new_events": 0,
+      "rounds_played": 0,
+      "page_views": 0,
+      "unique_visitors": 0
     }
   ]
 }
