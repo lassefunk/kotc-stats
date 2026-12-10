@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:05:07.919Z",
+  "generated_at": "2026-12-10T21:05:07.442Z",
   "totals": {
     "users": 40,
     "clubs": 44,
@@ -9,7 +9,7 @@
     "events_ongoing": 37,
     "rounds": 696,
     "rating_changes": 2784,
-    "page_views": 1991,
+    "page_views": 1998,
     "unique_visitors": 556,
     "unique_visitors_in_period": 556
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 1204,
+        "views": 1211,
         "visitors": 198
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1666,
+        "views": 1673,
         "visitors": 303
       },
       {
@@ -102,12 +102,12 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 527,
+        "views": 528,
         "visitors": 267
       },
       {
         "value": "/dashboard",
-        "views": 334,
+        "views": 336,
         "visitors": 53
       },
       {
@@ -117,7 +117,7 @@
       },
       {
         "value": "/auth",
-        "views": 123,
+        "views": 124,
         "visitors": 82
       },
       {
@@ -132,8 +132,8 @@
       },
       {
         "value": "/groups/28230755-9282-4e40-9357-8cf371040fea",
-        "views": 34,
-        "visitors": 4
+        "views": 36,
+        "visitors": 5
       },
       {
         "value": "/groups/0b54fd22-61ab-4181-892e-79264b8f8bbc",
@@ -196,6 +196,11 @@
         "visitors": 9
       },
       {
+        "value": "/events/7b612c56-2d03-49b9-9c8b-bceb83a6cc77",
+        "views": 10,
+        "visitors": 7
+      },
+      {
         "value": "/me",
         "views": 9,
         "visitors": 7
@@ -209,11 +214,6 @@
         "value": "/events/78f00650-6e5c-444a-b074-92b3ad022529",
         "views": 9,
         "visitors": 3
-      },
-      {
-        "value": "/events/7b612c56-2d03-49b9-9c8b-bceb83a6cc77",
-        "views": 9,
-        "visitors": 6
       },
       {
         "value": "/events/46bb6fd3-0608-4e54-a8a3-81235e5d4a79",
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1484,
+        "views": 1491,
         "visitors": 206
       },
       {
@@ -338,7 +338,7 @@
       },
       {
         "value": "desktop",
-        "views": 381,
+        "views": 388,
         "visitors": 87
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "value": "Chrome",
-        "views": 391,
+        "views": 398,
         "visitors": 119
       },
       {
@@ -392,7 +392,7 @@
       },
       {
         "value": "Windows",
-        "views": 328,
+        "views": 335,
         "visitors": 54
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1517,
+        "views": 1524,
         "visitors": 200
       },
       {
@@ -4102,8 +4102,8 @@
       "new_players": 12,
       "new_events": 3,
       "rounds_played": 28,
-      "page_views": 63,
-      "unique_visitors": 22
+      "page_views": 70,
+      "unique_visitors": 23
     }
   ]
 }
