@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:05:08.162Z",
+  "generated_at": "2026-12-10T08:05:07.549Z",
   "totals": {
     "users": 40,
     "clubs": 43,
@@ -9,7 +9,7 @@
     "events_ongoing": 37,
     "rounds": 668,
     "rating_changes": 2672,
-    "page_views": 1928,
+    "page_views": 1931,
     "unique_visitors": 539,
     "unique_visitors_in_period": 539
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 1153,
+        "views": 1156,
         "visitors": 190
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1612,
+        "views": 1615,
         "visitors": 295
       },
       {
@@ -102,12 +102,12 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 512,
+        "views": 513,
         "visitors": 263
       },
       {
         "value": "/dashboard",
-        "views": 325,
+        "views": 326,
         "visitors": 52
       },
       {
@@ -137,7 +137,7 @@
       },
       {
         "value": "/groups/28230755-9282-4e40-9357-8cf371040fea",
-        "views": 27,
+        "views": 28,
         "visitors": 3
       },
       {
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1438,
+        "views": 1441,
         "visitors": 202
       },
       {
@@ -333,7 +333,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1206,
+        "views": 1209,
         "visitors": 214
       },
       {
@@ -355,7 +355,7 @@
     "browsers": [
       {
         "value": "Other",
-        "views": 818,
+        "views": 821,
         "visitors": 89
       },
       {
@@ -387,7 +387,7 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1179,
+        "views": 1182,
         "visitors": 191
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1467,
+        "views": 1470,
         "visitors": 196
       },
       {
@@ -4102,8 +4102,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
+      "page_views": 3,
+      "unique_visitors": 1
     }
   ]
 }
