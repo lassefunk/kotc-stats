@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:05:05.124Z",
+  "generated_at": "2026-12-11T23:05:05.666Z",
   "totals": {
     "users": 42,
     "clubs": 46,
@@ -9,7 +9,7 @@
     "events_ongoing": 38,
     "rounds": 731,
     "rating_changes": 2924,
-    "page_views": 2093,
+    "page_views": 2094,
     "unique_visitors": 568,
     "unique_visitors_in_period": 488
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 1155,
+        "views": 1156,
         "visitors": 181
       },
       {
@@ -80,7 +80,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1535,
+        "views": 1536,
         "visitors": 241
       },
       {
@@ -102,7 +102,7 @@
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 194,
+        "views": 195,
         "visitors": 27
       },
       {
@@ -221,7 +221,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1386,
+        "views": 1387,
         "visitors": 159
       },
       {
@@ -318,7 +318,7 @@
       },
       {
         "value": "desktop",
-        "views": 330,
+        "views": 331,
         "visitors": 73
       },
       {
@@ -345,7 +345,7 @@
       },
       {
         "value": "Edge",
-        "views": 100,
+        "views": 101,
         "visitors": 3
       },
       {
@@ -362,7 +362,7 @@
       },
       {
         "value": "Windows",
-        "views": 287,
+        "views": 288,
         "visitors": 43
       },
       {
@@ -389,7 +389,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1424,
+        "views": 1425,
         "visitors": 160
       },
       {
@@ -712,7 +712,7 @@
       "new_players": 24,
       "new_events": 6,
       "rounds_played": 33,
-      "page_views": 82,
+      "page_views": 83,
       "unique_visitors": 17
     }
   ]
