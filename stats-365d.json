@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:05:06.398Z",
+  "generated_at": "2026-12-11T20:05:08.757Z",
   "totals": {
     "users": 42,
     "clubs": 46,
@@ -9,16 +9,16 @@
     "events_ongoing": 38,
     "rounds": 731,
     "rating_changes": 2924,
-    "page_views": 2084,
-    "unique_visitors": 567,
-    "unique_visitors_in_period": 567
+    "page_views": 2087,
+    "unique_visitors": 568,
+    "unique_visitors_in_period": 568
   },
   "days": 365,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 1269,
+        "views": 1270,
         "visitors": 205
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1754,
+        "views": 1755,
         "visitors": 311
       },
       {
@@ -112,7 +112,7 @@
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 190,
+        "views": 191,
         "visitors": 27
       },
       {
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1570,
+        "views": 1571,
         "visitors": 213
       },
       {
@@ -333,7 +333,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1317,
+        "views": 1318,
         "visitors": 227
       },
       {
@@ -365,7 +365,7 @@
       },
       {
         "value": "Safari",
-        "views": 372,
+        "views": 373,
         "visitors": 108
       },
       {
@@ -387,7 +387,7 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1301,
+        "views": 1302,
         "visitors": 205
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1604,
+        "views": 1605,
         "visitors": 207
       },
       {
@@ -4102,8 +4102,8 @@
       "new_players": 24,
       "new_events": 6,
       "rounds_played": 33,
-      "page_views": 73,
-      "unique_visitors": 16
+      "page_views": 76,
+      "unique_visitors": 17
     }
   ]
 }
