@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:05:06.777Z",
+  "generated_at": "2026-12-11T02:05:06.938Z",
   "totals": {
     "users": 40,
     "clubs": 44,
@@ -9,7 +9,7 @@
     "events_ongoing": 37,
     "rounds": 698,
     "rating_changes": 2792,
-    "page_views": 2011,
+    "page_views": 2012,
     "unique_visitors": 560,
     "unique_visitors_in_period": 560
   },
@@ -28,7 +28,7 @@
       },
       {
         "value": "lovable.dev",
-        "views": 94,
+        "views": 95,
         "visitors": 16
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1685,
+        "views": 1686,
         "visitors": 306
       },
       {
@@ -102,7 +102,7 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 529,
+        "views": 530,
         "visitors": 268
       },
       {
@@ -236,7 +236,7 @@
       },
       {
         "value": "(none)",
-        "views": 81,
+        "views": 82,
         "visitors": 14
       },
       {
@@ -338,7 +338,7 @@
       },
       {
         "value": "desktop",
-        "views": 388,
+        "views": 389,
         "visitors": 87
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "value": "Chrome",
-        "views": 402,
+        "views": 403,
         "visitors": 121
       },
       {
@@ -392,7 +392,7 @@
       },
       {
         "value": "Windows",
-        "views": 335,
+        "views": 336,
         "visitors": 54
       },
       {
@@ -424,7 +424,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1536,
+        "views": 1537,
         "visitors": 203
       },
       {
@@ -4102,8 +4102,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
+      "page_views": 1,
+      "unique_visitors": 1
     }
   ]
 }
