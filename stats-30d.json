@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:05:04.992Z",
+  "generated_at": "2026-12-15T14:05:05.427Z",
   "totals": {
     "users": 42,
     "clubs": 46,
@@ -9,17 +9,17 @@
     "events_ongoing": 38,
     "rounds": 731,
     "rating_changes": 2924,
-    "page_views": 2144,
-    "unique_visitors": 586,
-    "unique_visitors_in_period": 439
+    "page_views": 2145,
+    "unique_visitors": 587,
+    "unique_visitors_in_period": 440
   },
   "days": 30,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 887,
-        "visitors": 155
+        "views": 888,
+        "visitors": 156
       },
       {
         "value": "appleid.apple.com",
@@ -75,15 +75,15 @@
       },
       {
         "value": "fb",
-        "views": 23,
-        "visitors": 21
+        "views": 24,
+        "visitors": 22
       }
     ],
     "top_pages": [
       {
         "value": "/",
-        "views": 373,
-        "visitors": 165
+        "views": 374,
+        "visitors": 166
       },
       {
         "value": "/dashboard",
@@ -211,8 +211,8 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1096,
-        "visitors": 116
+        "views": 1097,
+        "visitors": 117
       },
       {
         "value": "(none)",
@@ -298,8 +298,8 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 921,
-        "visitors": 141
+        "views": 922,
+        "visitors": 142
       },
       {
         "value": "desktop",
@@ -320,8 +320,8 @@
       },
       {
         "value": "Safari",
-        "views": 295,
-        "visitors": 71
+        "views": 296,
+        "visitors": 72
       },
       {
         "value": "Chrome",
@@ -342,8 +342,8 @@
     "os": [
       {
         "value": "iOS",
-        "views": 925,
-        "visitors": 134
+        "views": 926,
+        "visitors": 135
       },
       {
         "value": "Windows",
@@ -379,8 +379,8 @@
       },
       {
         "value": "en",
-        "views": 108,
-        "visitors": 83
+        "views": 109,
+        "visitors": 84
       },
       {
         "value": "pt",
@@ -697,8 +697,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 12,
-      "unique_visitors": 6
+      "page_views": 13,
+      "unique_visitors": 7
     }
   ]
 }
