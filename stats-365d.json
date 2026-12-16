@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:05:06.965Z",
+  "generated_at": "2026-12-16T17:05:08.171Z",
   "totals": {
     "users": 44,
     "clubs": 48,
@@ -9,17 +9,17 @@
     "events_ongoing": 40,
     "rounds": 755,
     "rating_changes": 3020,
-    "page_views": 2192,
-    "unique_visitors": 600,
-    "unique_visitors_in_period": 600
+    "page_views": 2193,
+    "unique_visitors": 601,
+    "unique_visitors_in_period": 601
   },
   "days": 365,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 1336,
-        "visitors": 220
+        "views": 1337,
+        "visitors": 221
       },
       {
         "value": "appleid.apple.com",
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1830,
-        "visitors": 322
+        "views": 1831,
+        "visitors": 323
       },
       {
         "value": "fb",
@@ -181,6 +181,11 @@
         "visitors": 4
       },
       {
+        "value": "/privacy",
+        "views": 13,
+        "visitors": 12
+      },
+      {
         "value": "/me",
         "views": 12,
         "visitors": 9
@@ -194,11 +199,6 @@
         "value": "/events/7b612c56-2d03-49b9-9c8b-bceb83a6cc77",
         "views": 12,
         "visitors": 9
-      },
-      {
-        "value": "/privacy",
-        "views": 12,
-        "visitors": 11
       },
       {
         "value": "/about",
@@ -241,8 +241,8 @@
       },
       {
         "value": "US",
-        "views": 48,
-        "visitors": 46
+        "views": 49,
+        "visitors": 47
       },
       {
         "value": "SE",
@@ -338,8 +338,8 @@
       },
       {
         "value": "desktop",
-        "views": 419,
-        "visitors": 93
+        "views": 420,
+        "visitors": 94
       },
       {
         "value": "tablet",
@@ -360,8 +360,8 @@
       },
       {
         "value": "Chrome",
-        "views": 421,
-        "visitors": 126
+        "views": 422,
+        "visitors": 127
       },
       {
         "value": "Safari",
@@ -392,8 +392,8 @@
       },
       {
         "value": "Windows",
-        "views": 364,
-        "visitors": 58
+        "views": 365,
+        "visitors": 59
       },
       {
         "value": "Android",
@@ -429,8 +429,8 @@
       },
       {
         "value": "en",
-        "views": 171,
-        "visitors": 121
+        "views": 172,
+        "visitors": 122
       },
       {
         "value": "(none)",
@@ -4102,8 +4102,8 @@
       "new_players": 24,
       "new_events": 6,
       "rounds_played": 24,
-      "page_views": 31,
-      "unique_visitors": 10
+      "page_views": 32,
+      "unique_visitors": 11
     }
   ]
 }
