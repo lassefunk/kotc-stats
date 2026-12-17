@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:05:08.562Z",
+  "generated_at": "2026-12-17T17:05:07.235Z",
   "totals": {
     "users": 45,
     "clubs": 49,
@@ -9,9 +9,9 @@
     "events_ongoing": 41,
     "rounds": 767,
     "rating_changes": 3068,
-    "page_views": 2221,
-    "unique_visitors": 609,
-    "unique_visitors_in_period": 609
+    "page_views": 2222,
+    "unique_visitors": 610,
+    "unique_visitors_in_period": 610
   },
   "days": 365,
   "sources": {
@@ -4102,8 +4102,8 @@
       "new_players": 12,
       "new_events": 3,
       "rounds_played": 12,
-      "page_views": 22,
-      "unique_visitors": 5
+      "page_views": 23,
+      "unique_visitors": 6
     }
   ]
 }
