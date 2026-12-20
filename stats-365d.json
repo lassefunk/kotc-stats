@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:05:06.718Z",
+  "generated_at": "2026-12-20T10:05:06.596Z",
   "totals": {
     "users": 45,
     "clubs": 49,
@@ -9,7 +9,7 @@
     "events_ongoing": 41,
     "rounds": 767,
     "rating_changes": 3068,
-    "page_views": 2246,
+    "page_views": 2251,
     "unique_visitors": 627,
     "unique_visitors_in_period": 627
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 1371,
+        "views": 1376,
         "visitors": 231
       },
       {
@@ -85,7 +85,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1867,
+        "views": 1872,
         "visitors": 334
       },
       {
@@ -107,7 +107,7 @@
       },
       {
         "value": "/dashboard",
-        "views": 372,
+        "views": 374,
         "visitors": 63
       },
       {
@@ -117,7 +117,7 @@
       },
       {
         "value": "/auth",
-        "views": 144,
+        "views": 147,
         "visitors": 92
       },
       {
@@ -231,7 +231,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1669,
+        "views": 1674,
         "visitors": 225
       },
       {
@@ -338,7 +338,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1401,
+        "views": 1406,
         "visitors": 243
       },
       {
@@ -370,7 +370,7 @@
       },
       {
         "value": "Safari",
-        "views": 397,
+        "views": 402,
         "visitors": 120
       },
       {
@@ -392,7 +392,7 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1385,
+        "views": 1390,
         "visitors": 221
       },
       {
@@ -429,7 +429,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 1702,
+        "views": 1707,
         "visitors": 215
       },
       {
@@ -4107,8 +4107,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 5,
-      "unique_visitors": 4
+      "page_views": 10,
+      "unique_visitors": 5
     }
   ]
 }
