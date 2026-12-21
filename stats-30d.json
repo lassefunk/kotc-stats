@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T20:05:05.164Z",
+  "generated_at": "2026-12-21T21:05:05.661Z",
   "totals": {
     "users": 47,
-    "clubs": 52,
-    "players": 522,
-    "events": 140,
-    "events_closed": 98,
+    "clubs": 53,
+    "players": 526,
+    "events": 141,
+    "events_closed": 99,
     "events_ongoing": 42,
-    "rounds": 809,
-    "rating_changes": 3236,
-    "page_views": 2408,
+    "rounds": 812,
+    "rating_changes": 3248,
+    "page_views": 2413,
     "unique_visitors": 663,
     "unique_visitors_in_period": 347
   },
@@ -18,7 +18,7 @@
     "referrers": [
       {
         "value": "(none)",
-        "views": 820,
+        "views": 825,
         "visitors": 152
       },
       {
@@ -65,7 +65,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1068,
+        "views": 1073,
         "visitors": 167
       },
       {
@@ -82,12 +82,12 @@
       },
       {
         "value": "/dashboard",
-        "views": 192,
+        "views": 193,
         "visitors": 47
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 184,
+        "views": 185,
         "visitors": 27
       },
       {
@@ -206,7 +206,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 970,
+        "views": 975,
         "visitors": 105
       },
       {
@@ -298,7 +298,7 @@
       },
       {
         "value": "desktop",
-        "views": 231,
+        "views": 236,
         "visitors": 50
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "value": "Edge",
-        "views": 103,
+        "views": 108,
         "visitors": 2
       }
     ],
@@ -337,7 +337,7 @@
       },
       {
         "value": "Windows",
-        "views": 201,
+        "views": 206,
         "visitors": 26
       },
       {
@@ -364,7 +364,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 985,
+        "views": 990,
         "visitors": 103
       },
       {
@@ -683,11 +683,11 @@
     {
       "date": "2026-12-21",
       "new_users": 2,
-      "new_clubs": 3,
-      "new_players": 30,
-      "new_events": 8,
-      "rounds_played": 42,
-      "page_views": 136,
+      "new_clubs": 4,
+      "new_players": 34,
+      "new_events": 9,
+      "rounds_played": 45,
+      "page_views": 141,
       "unique_visitors": 37
     }
   ]
