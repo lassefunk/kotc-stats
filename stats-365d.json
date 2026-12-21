@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:05:06.977Z",
+  "generated_at": "2026-12-21T10:05:07.354Z",
   "totals": {
     "users": 46,
     "clubs": 51,
@@ -9,17 +9,17 @@
     "events_ongoing": 43,
     "rounds": 787,
     "rating_changes": 3148,
-    "page_views": 2316,
-    "unique_visitors": 638,
-    "unique_visitors_in_period": 638
+    "page_views": 2360,
+    "unique_visitors": 658,
+    "unique_visitors_in_period": 658
   },
   "days": 365,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 1417,
-        "visitors": 237
+        "views": 1436,
+        "visitors": 240
       },
       {
         "value": "appleid.apple.com",
@@ -28,7 +28,7 @@
       },
       {
         "value": "lovable.dev",
-        "views": 99,
+        "views": 100,
         "visitors": 16
       },
       {
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1929,
-        "visitors": 340
+        "views": 1949,
+        "visitors": 343
       },
       {
         "value": "fb",
@@ -102,17 +102,17 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 583,
-        "visitors": 289
+        "views": 591,
+        "visitors": 292
       },
       {
         "value": "/dashboard",
-        "views": 382,
+        "views": 385,
         "visitors": 65
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 219,
+        "views": 222,
         "visitors": 29
       },
       {
@@ -151,6 +151,11 @@
         "visitors": 16
       },
       {
+        "value": "/events/bb5d60e4-72d1-4f7e-9767-2fc77fb5cda8",
+        "views": 18,
+        "visitors": 5
+      },
+      {
         "value": "/events/9cce0c81-89c8-4471-870f-b55d73ce4414",
         "views": 18,
         "visitors": 8
@@ -161,19 +166,9 @@
         "visitors": 2
       },
       {
-        "value": "/events/bb5d60e4-72d1-4f7e-9767-2fc77fb5cda8",
-        "views": 17,
-        "visitors": 4
-      },
-      {
         "value": "/events/b894a91e-6ad1-4902-a976-9af59080251c",
         "views": 15,
         "visitors": 8
-      },
-      {
-        "value": "/groups/5763505b-8143-426e-988f-fd39de2c7fd6",
-        "views": 14,
-        "visitors": 3
       },
       {
         "value": "/privacy",
@@ -181,14 +176,14 @@
         "visitors": 13
       },
       {
-        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
-        "views": 13,
-        "visitors": 5
+        "value": "/groups/5763505b-8143-426e-988f-fd39de2c7fd6",
+        "views": 14,
+        "visitors": 3
       },
       {
-        "value": "/groups/fea2758d-3f47-4c44-ad83-fcd3d8a2ade2",
+        "value": "/groups/fc5dacce-8e26-4920-85f8-7e15b8e7523d",
         "views": 13,
-        "visitors": 4
+        "visitors": 3
       },
       {
         "value": "/me",
@@ -196,9 +191,14 @@
         "visitors": 10
       },
       {
-        "value": "/terms",
-        "views": 12,
-        "visitors": 9
+        "value": "/groups/fea2758d-3f47-4c44-ad83-fcd3d8a2ade2",
+        "views": 13,
+        "visitors": 4
+      },
+      {
+        "value": "/events/2bbf0355-ac7e-4a8a-ae25-982e5cc683ef",
+        "views": 13,
+        "visitors": 5
       },
       {
         "value": "/about",
@@ -211,17 +211,17 @@
         "visitors": 9
       },
       {
-        "value": "/groups/fc5dacce-8e26-4920-85f8-7e15b8e7523d",
-        "views": 11,
-        "visitors": 3
+        "value": "/terms",
+        "views": 12,
+        "visitors": 9
       },
       {
-        "value": "/events/78f00650-6e5c-444a-b074-92b3ad022529",
+        "value": "/groups/615b28bb-14b2-409c-b40c-032026b36f54",
         "views": 9,
         "visitors": 3
       },
       {
-        "value": "/groups/615b28bb-14b2-409c-b40c-032026b36f54",
+        "value": "/events/78f00650-6e5c-444a-b074-92b3ad022529",
         "views": 9,
         "visitors": 3
       }
@@ -231,12 +231,12 @@
     "countries": [
       {
         "value": "DK",
-        "views": 1724,
+        "views": 1737,
         "visitors": 226
       },
       {
         "value": "(none)",
-        "views": 85,
+        "views": 89,
         "visitors": 14
       },
       {
@@ -246,8 +246,8 @@
       },
       {
         "value": "SE",
-        "views": 16,
-        "visitors": 15
+        "views": 19,
+        "visitors": 18
       },
       {
         "value": "DE",
@@ -338,12 +338,12 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1447,
-        "visitors": 244
+        "views": 1451,
+        "visitors": 247
       },
       {
         "value": "desktop",
-        "views": 442,
+        "views": 458,
         "visitors": 103
       },
       {
@@ -365,13 +365,13 @@
       },
       {
         "value": "Chrome",
-        "views": 469,
+        "views": 485,
         "visitors": 136
       },
       {
         "value": "Safari",
-        "views": 415,
-        "visitors": 120
+        "views": 419,
+        "visitors": 123
       },
       {
         "value": "Edge",
@@ -392,12 +392,12 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1403,
-        "visitors": 221
+        "views": 1407,
+        "visitors": 224
       },
       {
         "value": "Windows",
-        "views": 379,
+        "views": 395,
         "visitors": 61
       },
       {
@@ -429,13 +429,13 @@
     "languages": [
       {
         "value": "da",
-        "views": 1758,
+        "views": 1775,
         "visitors": 216
       },
       {
         "value": "en",
-        "views": 183,
-        "visitors": 132
+        "views": 186,
+        "visitors": 135
       },
       {
         "value": "(none)",
@@ -4107,8 +4107,8 @@
       "new_players": 17,
       "new_events": 5,
       "rounds_played": 20,
-      "page_views": 44,
-      "unique_visitors": 9
+      "page_views": 88,
+      "unique_visitors": 30
     }
   ]
 }
