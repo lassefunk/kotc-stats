@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:05:07.057Z",
+  "generated_at": "2026-12-23T00:05:07.484Z",
   "totals": {
     "users": 47,
     "clubs": 53,
@@ -9,9 +9,9 @@
     "events_ongoing": 42,
     "rounds": 812,
     "rating_changes": 3248,
-    "page_views": 2426,
-    "unique_visitors": 669,
-    "unique_visitors_in_period": 669
+    "page_views": 2429,
+    "unique_visitors": 671,
+    "unique_visitors_in_period": 671
   },
   "days": 365,
   "sources": {
@@ -460,16 +460,6 @@
     ]
   },
   "daily": [
-    {
-      "date": "2025-12-23",
-      "new_users": 0,
-      "new_clubs": 0,
-      "new_players": 0,
-      "new_events": 0,
-      "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
-    },
     {
       "date": "2025-12-24",
       "new_users": 0,
@@ -4107,8 +4097,18 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 6,
-      "unique_visitors": 5
+      "page_views": 9,
+      "unique_visitors": 7
+    },
+    {
+      "date": "2026-12-23",
+      "new_users": 0,
+      "new_clubs": 0,
+      "new_players": 0,
+      "new_events": 0,
+      "rounds_played": 0,
+      "page_views": 0,
+      "unique_visitors": 0
     }
   ]
 }
