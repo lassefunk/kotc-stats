@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:05:04.708Z",
+  "generated_at": "2026-12-24T08:05:05.045Z",
   "totals": {
     "users": 47,
     "clubs": 53,
@@ -9,17 +9,17 @@
     "events_ongoing": 42,
     "rounds": 812,
     "rating_changes": 3248,
-    "page_views": 2432,
-    "unique_visitors": 674,
-    "unique_visitors_in_period": 324
+    "page_views": 2433,
+    "unique_visitors": 675,
+    "unique_visitors_in_period": 325
   },
   "days": 30,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 789,
-        "visitors": 143
+        "views": 790,
+        "visitors": 144
       },
       {
         "value": "appleid.apple.com",
@@ -65,8 +65,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 1025,
-        "visitors": 154
+        "views": 1026,
+        "visitors": 155
       },
       {
         "value": "fb",
@@ -77,8 +77,8 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 251,
-        "visitors": 118
+        "views": 252,
+        "visitors": 119
       },
       {
         "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
@@ -245,14 +245,14 @@
         "visitors": 1
       },
       {
-        "value": "IT",
-        "views": 2,
-        "visitors": 2
-      },
-      {
         "value": "HK",
         "views": 2,
         "visitors": 1
+      },
+      {
+        "value": "IT",
+        "views": 2,
+        "visitors": 2
       },
       {
         "value": "AR",
@@ -280,6 +280,11 @@
         "visitors": 1
       },
       {
+        "value": "PL",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "value": "CA",
         "views": 1,
         "visitors": 1
@@ -293,8 +298,8 @@
       },
       {
         "value": "desktop",
-        "views": 233,
-        "visitors": 46
+        "views": 234,
+        "visitors": 47
       },
       {
         "value": "tablet",
@@ -315,8 +320,8 @@
       },
       {
         "value": "Chrome",
-        "views": 189,
-        "visitors": 51
+        "views": 190,
+        "visitors": 52
       },
       {
         "value": "Edge",
@@ -347,8 +352,8 @@
       },
       {
         "value": "Linux",
-        "views": 5,
-        "visitors": 5
+        "views": 6,
+        "visitors": 6
       },
       {
         "value": "Other",
@@ -364,8 +369,8 @@
       },
       {
         "value": "en",
-        "views": 84,
-        "visitors": 66
+        "views": 85,
+        "visitors": 67
       },
       {
         "value": "zh",
@@ -677,8 +682,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
+      "page_views": 1,
+      "unique_visitors": 1
     }
   ]
 }
