@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:05:04.929Z",
+  "generated_at": "2026-12-30T11:05:05.570Z",
   "totals": {
     "users": 47,
     "clubs": 53,
@@ -9,7 +9,7 @@
     "events_ongoing": 42,
     "rounds": 817,
     "rating_changes": 3268,
-    "page_views": 2488,
+    "page_views": 2489,
     "unique_visitors": 698,
     "unique_visitors_in_period": 295
   },
@@ -23,7 +23,7 @@
       },
       {
         "value": "appleid.apple.com",
-        "views": 142,
+        "views": 143,
         "visitors": 6
       },
       {
@@ -60,7 +60,7 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 867,
+        "views": 868,
         "visitors": 139
       },
       {
@@ -76,14 +76,14 @@
         "visitors": 103
       },
       {
+        "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
+        "views": 155,
+        "visitors": 25
+      },
+      {
         "value": "/dashboard",
         "views": 154,
         "visitors": 40
-      },
-      {
-        "value": "/groups/5ef74821-e736-43d0-b808-739ad16c381d",
-        "views": 154,
-        "visitors": 24
       },
       {
         "value": "/auth",
@@ -201,7 +201,7 @@
     "countries": [
       {
         "value": "DK",
-        "views": 784,
+        "views": 785,
         "visitors": 81
       },
       {
@@ -283,7 +283,7 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 673,
+        "views": 674,
         "visitors": 99
       },
       {
@@ -305,7 +305,7 @@
       },
       {
         "value": "Safari",
-        "views": 279,
+        "views": 280,
         "visitors": 57
       },
       {
@@ -322,7 +322,7 @@
     "os": [
       {
         "value": "iOS",
-        "views": 638,
+        "views": 639,
         "visitors": 96
       },
       {
@@ -354,7 +354,7 @@
     "languages": [
       {
         "value": "da",
-        "views": 801,
+        "views": 802,
         "visitors": 77
       },
       {
@@ -672,8 +672,8 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 1,
-      "unique_visitors": 1
+      "page_views": 2,
+      "unique_visitors": 2
     }
   ]
 }
