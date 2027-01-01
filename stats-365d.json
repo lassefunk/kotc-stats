@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:05:06.717Z",
+  "generated_at": "2027-01-01T00:05:06.537Z",
   "totals": {
     "users": 47,
     "clubs": 53,
@@ -9,17 +9,17 @@
     "events_ongoing": 42,
     "rounds": 817,
     "rating_changes": 3268,
-    "page_views": 2494,
-    "unique_visitors": 702,
-    "unique_visitors_in_period": 702
+    "page_views": 2495,
+    "unique_visitors": 703,
+    "unique_visitors_in_period": 703
   },
   "days": 365,
   "sources": {
     "referrers": [
       {
         "value": "(none)",
-        "views": 1528,
-        "visitors": 262
+        "views": 1529,
+        "visitors": 263
       },
       {
         "value": "appleid.apple.com",
@@ -85,8 +85,8 @@
     "utm_sources": [
       {
         "value": "(none)",
-        "views": 2058,
-        "visitors": 367
+        "views": 2059,
+        "visitors": 368
       },
       {
         "value": "fb",
@@ -102,8 +102,8 @@
     "top_pages": [
       {
         "value": "/",
-        "views": 609,
-        "visitors": 306
+        "views": 610,
+        "visitors": 307
       },
       {
         "value": "/dashboard",
@@ -241,8 +241,8 @@
       },
       {
         "value": "US",
-        "views": 57,
-        "visitors": 55
+        "views": 58,
+        "visitors": 56
       },
       {
         "value": "NL",
@@ -343,8 +343,8 @@
     "devices": [
       {
         "value": "mobile",
-        "views": 1524,
-        "visitors": 253
+        "views": 1525,
+        "visitors": 254
       },
       {
         "value": "desktop",
@@ -375,8 +375,8 @@
       },
       {
         "value": "Safari",
-        "views": 451,
-        "visitors": 126
+        "views": 452,
+        "visitors": 127
       },
       {
         "value": "Edge",
@@ -397,8 +397,8 @@
     "os": [
       {
         "value": "iOS",
-        "views": 1467,
-        "visitors": 230
+        "views": 1468,
+        "visitors": 231
       },
       {
         "value": "Windows",
@@ -439,8 +439,8 @@
       },
       {
         "value": "en",
-        "views": 204,
-        "visitors": 151
+        "views": 205,
+        "visitors": 152
       },
       {
         "value": "(none)",
@@ -465,16 +465,6 @@
     ]
   },
   "daily": [
-    {
-      "date": "2026-01-01",
-      "new_users": 0,
-      "new_clubs": 0,
-      "new_players": 0,
-      "new_events": 0,
-      "rounds_played": 0,
-      "page_views": 0,
-      "unique_visitors": 0
-    },
     {
       "date": "2026-01-02",
       "new_users": 0,
@@ -4112,8 +4102,18 @@
       "new_players": 0,
       "new_events": 0,
       "rounds_played": 0,
-      "page_views": 2,
-      "unique_visitors": 2
+      "page_views": 3,
+      "unique_visitors": 3
+    },
+    {
+      "date": "2027-01-01",
+      "new_users": 0,
+      "new_clubs": 0,
+      "new_players": 0,
+      "new_events": 0,
+      "rounds_played": 0,
+      "page_views": 0,
+      "unique_visitors": 0
     }
   ]
 }
